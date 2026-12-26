@@ -1,4 +1,4 @@
-const CACHE='fightform-v1.7';
+const CACHE='fightform-v1.8';
 const ROOT=new URL('./',self.location.href);
 const INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['index.html','manifest.webmanifest','icon.svg'].map(p=>new URL(p,ROOT).href);
